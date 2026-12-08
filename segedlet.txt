@@ -1,0 +1,20 @@
+TELEFONKÖNYV PROGRAM SEGÉDLET
+
+A program neveket, telefonszámokat és e-mail címeket tárol.
+
+1. Telefonkönyv listázás:
+    Megjeleníti a telefonkönyvben tárolt adatokat.
+
+2. Új adat bevitele:
+    Bekéri a nevet, telefonszámot és e-mail címet.
+    Az adatokat a telefonkonyv.txt fájlba menti.
+    Ugyanaz a név csak egyszer szerepelhet a telefonkönyben.
+
+3. Keresés név szerint:
+    Megkeresi a beírt nevet, és megjeleníti a hozzá tartozó adatokat.
+
+4. Kilépés:
+    Leállítja a programot.
+
+5. Segédlet:
+    Megjeleníti ezt a tájékoztatót.
